@@ -5,5 +5,5 @@ Chap2:
 
 **Reference**:
 * Boot-up:  
-    http://www.edn.com/design/systems-design/4363984/Understanding-embedded-system-boot-techniques-4363984
+    http://www.edn.com/design/systems-design/4363984/Understanding-embedded-system-boot-techniques-4363984  
     http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-101-2/
