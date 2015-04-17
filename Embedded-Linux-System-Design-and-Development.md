@@ -7,7 +7,7 @@
 
 **Chap3**:  
 **Chap4**:  
-**Chap5**:  [link](https://drive.google.com/open?id=0B7MNHKZ9rjhidlpLUThObjlLUkE&authuser=0)
+**Chap5**:  [link](https://drive.google.com/file/d/0B7MNHKZ9rjhidlpLUThObjlLUkE/view?usp=sharing)
 
 **Reference**:
 * Boot-up:  
